@@ -216,7 +216,7 @@ export default function Home() {
       <section className="py-16 sm:py-24">
         <div className={container}>
           <h2 className="text-4xl text-center sm:text-5xl">Find your nearest branch</h2>
-          <p className="mt-4 max-w-2xl text-center text-black-900/75">
+          <p className="mt-4 max-w-2xl mx-auto text-center text-black-900/75">
             Call, message on WhatsApp or send a quote request straight to the
             branch closest to you.
           </p>
