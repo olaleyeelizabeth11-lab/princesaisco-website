@@ -14,20 +14,20 @@ import {
 import { site } from "@/lib/site";
 import { btnGhost, btnGold, btnNavy, container } from "@/lib/ui";
 
-// const steps = [
-//   {
-//     title: "Choose your products",
-//     text: "Add items from the catalogue with the size, grade and quantity you need.",
-//   },
-//   {
-//     title: "Pick your nearest branch",
-//     text: "Choose Lagos, Osogbo or Ejigbo. Your request goes to that branch.",
-//   },
-//   {
-//     title: "Send it on WhatsApp",
-//     text: "Your request opens in WhatsApp, ready to send. The branch replies with availability and pricing.",
-//   },
-// ];
+const steps = [
+  {
+    title: "Choose your products",
+    text: "Add items from the catalogue with the size, grade and quantity you need.",
+  },
+  {
+    title: "Pick your nearest branch",
+    text: "Choose Lagos, Osogbo or Ejigbo. Your request goes to that branch.",
+  },
+  {
+    title: "Send it on WhatsApp",
+    text: "Your request opens in WhatsApp, ready to send. The branch replies with availability and pricing.",
+  },
+];
 
 // Shown behind the hero text until a real photo is added at public/products/hero.jpg
 function HeroBackdrop() {
