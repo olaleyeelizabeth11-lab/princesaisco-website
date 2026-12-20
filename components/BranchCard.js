@@ -4,9 +4,9 @@ import { btnGold, btnOutline } from "@/lib/ui";
 
 export default function BranchCard({ branch }) {
   return (
-    <article className="flex h-full flex-col rounded-lg border border-t-4 border-navy-900/10 border-t-gold-500 bg-white p-6">
+    <article className="flex h-full flex-col rounded-lg border border-t-4 border-black-900/10  bg-white p-6">
       <h3 className="text-3xl text-navy-900">{branch.name}</h3>
-      <p className="mt-3 text-base text-navy-900/80">{branch.address}</p>
+      <p className="mt-3 text-base text-black-900/80">{branch.address}</p>
 
       <ul className="mt-4 space-y-1 text-base">
         {branch.phones.map((digits) => {
@@ -16,7 +16,7 @@ export default function BranchCard({ branch }) {
               {p.href ? (
                 <a
                   href={p.href}
-                  className="font-medium text-tint-700 underline decoration-gold-500 decoration-2 underline-offset-4 hover:text-navy-700"
+                  className="font-medium text-tint-700 underline decoration-gold-200 decoration-2 underline-offset-2 hover:text-navy-700"
                 >
                   {p.display}
                 </a>

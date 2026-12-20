@@ -16,8 +16,8 @@ export default async function ProductsPage({ searchParams }) {
     <>
       <section className="border-b border-navy-900/10 bg-tint-100 py-12 sm:py-16">
         <div className={container}>
-          <h1 className="text-5xl sm:text-6xl">Products</h1>
-          <p className="mt-4 max-w-2xl text-lg text-navy-900/75">
+          <h1 className="text-5xl text-center sm:text-6xl">Products</h1>
+          <p className="mt-4 max-w-2xl text-center text-lg text-navy-900/75">
             Search by name, standard or pressure rating, or filter by product
             line. Open any product to see its specification.
           </p>

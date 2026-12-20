@@ -5,11 +5,11 @@ import { site, whatsappLink } from "@/lib/site";
 import { categories } from "@/lib/products";
 import { container } from "@/lib/ui";
 
-const linkClass = "transition-colors hover:text-gold-600";
+const linkClass = "transition-colors hover:text-gold-400";
 
 export default function Footer() {
   return (
-    <footer className="bg-tint-100 text-navy-900/80">
+    <footer className="bg-tint-100 text-black-900/80">
       <div className="h-1 bg-gold-500" />
       <div className={`${container} grid gap-12 py-14 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.3fr]`}>
         <div>
@@ -71,7 +71,7 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="border-t border-navy-900/10">
+      <div className="border-t border-black-900/10 text-center">
         <div className={`${container} py-5 text-sm`}>
           &copy; <Year /> {site.name}. All rights reserved.
         </div>

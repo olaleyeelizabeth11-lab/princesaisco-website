@@ -15,14 +15,14 @@ export default function ContactPage() {
         <div className={container}>
           <h1 className="text-5xl sm:text-6xl">Contact us</h1>
           <p className="mt-4 max-w-2xl text-lg text-navy-900/75">
-            Visit or call the branch nearest to you, or message us on WhatsApp.
+            Visit or call the branch nearest to you, or message us on WhatsApp. You can also send a quote request directly to a branch..
           </p>
         </div>
       </section>
 
       <section className="py-12 sm:py-16">
         <div className={container}>
-          <h2 className="text-4xl">Our branches</h2>
+          <h2 className="text-4xl text-center">Our branches</h2>
           <div className="mt-8 grid gap-6 lg:grid-cols-3">
             {site.branches.map((b) => (
               <BranchCard key={b.id} branch={b} />
@@ -43,7 +43,7 @@ export default function ContactPage() {
                     href={whatsappLink("Hello, I would like to make an enquiry.")}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-tint-700 underline decoration-gold-500 decoration-2 underline-offset-4 hover:text-navy-700"
+                    className="text-tint-700  hover:text-navy-700"
                   >
                     {site.whatsappDisplay}
                   </a>
@@ -54,7 +54,7 @@ export default function ContactPage() {
                 <dd>
                   <a
                     href={`mailto:${site.email}`}
-                    className="text-tint-700 underline decoration-gold-500 decoration-2 underline-offset-4 hover:text-navy-700"
+                    className="text-tint-700 underline decoration-gold-100 decoration-1 underline-offset-2 hover:text-navy-700"
                   >
                     {site.email}
                   </a>

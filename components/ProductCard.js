@@ -9,7 +9,7 @@ export default function ProductCard({ product }) {
   return (
     <Link
       href={`/products/${product.slug}`}
-      className="group flex h-full flex-col overflow-hidden rounded-lg border border-t-4 border-navy-900/10 border-t-navy-900/10 bg-white transition-colors duration-200 hover:border-gold-500 hover:border-t-gold-500"
+      className="group flex h-full flex-col overflow-hidden rounded-lg border border-t-4 border-navy-900/10 border-t-navy-900/10 bg-white transition-colors duration-200 hover:border-gold-200"
     >
       {product.image ? (
         <div className="relative aspect-[4/3] overflow-hidden bg-tint-50">
@@ -30,9 +30,9 @@ export default function ProductCard({ product }) {
         </div>
       )}
       <div className="flex flex-1 flex-col p-5">
-        <p className="text-sm font-medium text-gold-600">{category?.name}</p>
+        <p className="text-lg font-medium text-black-600">{category?.name}</p>
         <h3 className="mt-1.5 text-2xl text-navy-900">{product.name}</h3>
-        <p className="mt-3 text-base text-navy-900/75">{product.summary}</p>
+        <p className="mt-3 text-base text-black-900/75">{product.summary}</p>
         <p className="mt-auto pt-5 text-base font-semibold text-tint-700 group-hover:text-gold-600">
           View details
         </p>

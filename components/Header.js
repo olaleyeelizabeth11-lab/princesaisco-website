@@ -29,7 +29,7 @@ export default function Header() {
   return (
     <>
       {/* Top information bar */}
-      <div className="hidden bg-tint-700 text-sm text-white sm:block">
+      {/* <div className="hidden bg-tint-700 text-sm text-white sm:block">
         <div className={`${container} flex items-center justify-between gap-6 py-2`}>
           <p>Lagos head office, with branches in Osogbo and Ejigbo</p>
           <p className="flex items-center gap-6">
@@ -46,9 +46,9 @@ export default function Header() {
             </a>
           </p>
         </div>
-      </div>
+      </div> */}
 
-      <header className="sticky top-0 z-40 border-b-2 border-gold-500 bg-white">
+      <header className="sticky top-0 z-40 border-b-1 border-gold-200 bg-white">
         <div className={`${container} flex h-16 items-center justify-between lg:h-20`}>
           <Link href="/" aria-label="Princesaisco home">
             <Logo />

@@ -14,20 +14,20 @@ import {
 import { site } from "@/lib/site";
 import { btnGhost, btnGold, btnNavy, container } from "@/lib/ui";
 
-const steps = [
-  {
-    title: "Choose your products",
-    text: "Add items from the catalogue with the size, grade and quantity you need.",
-  },
-  {
-    title: "Pick your nearest branch",
-    text: "Choose Lagos, Osogbo or Ejigbo. Your request goes to that branch.",
-  },
-  {
-    title: "Send it on WhatsApp",
-    text: "Your request opens in WhatsApp, ready to send. The branch replies with availability and pricing.",
-  },
-];
+// const steps = [
+//   {
+//     title: "Choose your products",
+//     text: "Add items from the catalogue with the size, grade and quantity you need.",
+//   },
+//   {
+//     title: "Pick your nearest branch",
+//     text: "Choose Lagos, Osogbo or Ejigbo. Your request goes to that branch.",
+//   },
+//   {
+//     title: "Send it on WhatsApp",
+//     text: "Your request opens in WhatsApp, ready to send. The branch replies with availability and pricing.",
+//   },
+// ];
 
 // Shown behind the hero text until a real photo is added at public/products/hero.jpg
 function HeroBackdrop() {
@@ -76,7 +76,7 @@ export default function Home() {
               className="rise text-5xl sm:text-6xl lg:text-7xl"
               style={{ animationDelay: "0.1s" }}
             >
-              Steel pipe, valves and couplings for lines that have to hold.
+              Steel pipe, valves and couplings for lines that <br/> have to hold.
             </h1>
             <p
               className="rise mt-6 max-w-2xl text-lg text-white/90 sm:text-xl"
@@ -101,7 +101,7 @@ export default function Home() {
         </div>
 
         {/* Branch quick pick */}
-        <div className={`${container} pb-8`}>
+        {/* <div className={`${container} pb-8`}>
           <div
             className="rise flex flex-col gap-4 rounded-lg bg-white p-4 text-navy-900 shadow-lg shadow-navy-950/20 sm:flex-row sm:items-center sm:justify-between sm:p-5"
             style={{ animationDelay: "0.55s" }}
@@ -121,7 +121,7 @@ export default function Home() {
               ))}
             </div>
           </div>
-        </div>
+        </div> */}
       </section>
 
       {/* Product lines */}
@@ -129,8 +129,8 @@ export default function Home() {
         <div className={`${container} grid gap-10 lg:grid-cols-[0.8fr_1.4fr] lg:gap-16`}>
           <div className="lg:sticky lg:top-28 lg:self-start">
             <h2 className="text-4xl sm:text-5xl">What we supply</h2>
-            <p className="mt-5 max-w-md text-navy-900/75">
-              Five product lines. Each product lists its standards, sizes and
+            <p className="mt-5 max-w-md text-black-900/75">
+              Each product lists its standards, sizes and
               pressure ratings so you can match it to your specification.
             </p>
             <Link href="/products" className={`${btnNavy} mt-7`}>
@@ -158,7 +158,7 @@ export default function Home() {
                       <span className="block font-display text-2xl font-bold text-navy-900 group-hover:text-tint-700 sm:text-3xl">
                         {c.name}
                       </span>
-                      <span className="mt-1 block text-base text-navy-900/70">
+                      <span className="mt-1 block text-base text-black-900/70">
                         {c.blurb}
                       </span>
                     </span>
@@ -181,7 +181,7 @@ export default function Home() {
             <h2 className="text-4xl sm:text-5xl">Featured products</h2>
             <Link
               href="/products"
-              className="text-base font-semibold text-tint-700 underline decoration-gold-500 decoration-2 underline-offset-4 hover:text-navy-700"
+              className="text-base font-semibold text-tint-700 underline decoration-gold-300 decoration-2 underline-offset-2 hover:text-navy-700"
             >
               View the full catalogue
             </Link>
@@ -197,15 +197,15 @@ export default function Home() {
       {/* How a quote works */}
       <section className="bg-tint-100 py-16 sm:py-24">
         <div className={container}>
-          <h2 className="text-4xl sm:text-5xl">How a quote works</h2>
+          <h2 className="text-4xl text-center sm:text-5xl">How a quote works</h2>
           <ol className="mt-12 grid gap-10 md:grid-cols-3">
             {steps.map((s, i) => (
-              <li key={s.title} className="border-t-2 border-gold-500 pt-5">
+              <li key={s.title} className="border-t-2 border-gold-400 pt-5">
                 <span className="font-display text-5xl font-bold text-gold-600">
                   {i + 1}
                 </span>
                 <h3 className="mt-3 text-2xl">{s.title}</h3>
-                <p className="mt-2 max-w-sm text-navy-900/75">{s.text}</p>
+                <p className="mt-2 max-w-sm text-black-900/75">{s.text}</p>
               </li>
             ))}
           </ol>
@@ -215,8 +215,8 @@ export default function Home() {
       {/* Branches */}
       <section className="py-16 sm:py-24">
         <div className={container}>
-          <h2 className="text-4xl sm:text-5xl">Find your nearest branch</h2>
-          <p className="mt-4 max-w-2xl text-navy-900/75">
+          <h2 className="text-4xl text-center sm:text-5xl">Find your nearest branch</h2>
+          <p className="mt-4 max-w-2xl text-center text-black-900/75">
             Call, message on WhatsApp or send a quote request straight to the
             branch closest to you.
           </p>
@@ -229,13 +229,13 @@ export default function Home() {
       </section>
 
       {/* Closing call to action */}
-      <section className="bg-gold-400/35 py-14 sm:py-16">
+      <section className="bg-gold-300/35 py-14 sm:py-16">
         <div className={`${container} flex flex-wrap items-center justify-between gap-6`}>
           <div>
             <h2 className="text-4xl text-navy-900 sm:text-5xl">
               Have a materials list ready?
             </h2>
-            <p className="mt-3 max-w-xl text-lg text-navy-900/80">
+            <p className="mt-3 max-w-xl text-lg text-black-900/80">
               Send it as it is. We will match it to what we supply.
             </p>
           </div>
